@@ -1,0 +1,18 @@
+{
+  "name": "motel4-lead-enrichment-agent",
+  "version": "0.1.0",
+  "description": "Web research agent that enriches independent hospitality leads (motels, hotels, hostels, B&Bs) with verified phone, website, and pain-quote data. Built for HackerSquad Build Night 2026-05-27.",
+  "type": "module",
+  "scripts": {
+    "scrape": "bun src/scrape.ts",
+    "enrich": "bun src/enrich.ts",
+    "demo": "bun src/demo.ts"
+  },
+  "dependencies": {
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/bun": "latest"
+  }
+}
